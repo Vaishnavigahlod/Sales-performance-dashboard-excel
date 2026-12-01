@@ -1,5 +1,5 @@
 # Sales Performance Dashboard - Excel
-![Dashboard] (dashboard.png)
+
 
 An interactive Sales Performance Dashboard built in MS Excel using PivotTables, PivotCharts, and Slicers.
 
@@ -23,3 +23,4 @@ An interactive Sales Performance Dashboard built in MS Excel using PivotTables, 
 - MS Excel
 - PivotTables
 - Slicers
+![Uploading dashboard.png…]()
